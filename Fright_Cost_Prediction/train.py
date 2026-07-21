@@ -34,7 +34,7 @@ def main():
 
         #select best model(lowest MAE)
 
-        best_model_info=min(results,key=lambda x:x['mae'])
+        best_model_info=min(results,key=lambda x:x['MAE'])
         best_model_name=best_model_info['model_name']
 
         best_model={
